@@ -1,8 +1,8 @@
 {
   "world": {
     "distDir": "./dist",
-    "title": "南の小島",
-    "description": "青空と真っ白な雲の下、波が寄せては返す小さな南の島。濡れると黒くなる砂浜、ヤシの木、蟹、貝殻とガラス瓶のあるリアルなビーチを歩けます。",
+    "title": "AI Slop 南の小島 muse-wonder-1.0",
+    "description": "AI評価用に自動生成した南の小島のXRiftワールド。青空と白い雲、濡れると黒くなる砂浜、波、ヤシ、蟹、貝殻とガラス瓶のある小さな島です。リポジトリ: https://github.com/usaturn/xrift-world-southern-islet05",
     "thumbnailPath": "thumbnail.png",
     "buildCommand": "npm run build",
     "ignore": [
