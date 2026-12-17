@@ -1,8 +1,8 @@
 {
   "world": {
     "distDir": "./dist",
-    "title": "サンプルワールド",
-    "description": "React Three FiberとRapierで作られたサンプルワールドです",
+    "title": "AI Slop 南の小島 muse-wonder-1.0",
+    "description": "AI評価用に自動生成した南の小島のXRiftワールド。青空と白い雲、濡れると黒くなる砂浜、波、ヤシ、蟹、貝殻とガラス瓶のある小さな島です。リポジトリ: https://github.com/usaturn/xrift-world-southern-islet05",
     "thumbnailPath": "thumbnail.png",
     "buildCommand": "npm run build",
     "ignore": [
