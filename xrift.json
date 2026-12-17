@@ -1,8 +1,8 @@
 {
   "world": {
     "distDir": "./dist",
-    "title": "サンプルワールド",
-    "description": "React Three FiberとRapierで作られたサンプルワールドです",
+    "title": "南の小島",
+    "description": "青空と真っ白な雲の下、波が寄せては返す小さな南の島。濡れると黒くなる砂浜、ヤシの木、蟹、貝殻とガラス瓶のあるリアルなビーチを歩けます。",
     "thumbnailPath": "thumbnail.png",
     "buildCommand": "npm run build",
     "ignore": [
